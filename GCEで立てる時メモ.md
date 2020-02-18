@@ -3,10 +3,13 @@
 #### 1. インスタンス起動
 
 VMのMarketPlaceからnvidia-docker系のやつでインスタンスを立てる。
+- 普通のOSイメージから立てる場合はホスト側で[GPUドライバのインストール](https://cloud.google.com/compute/docs/gpus/install-drivers-gpu)が必要
 
 > [MarketPlace検索「nvidia docker」](https://console.cloud.google.com/compute/instances?hl=ja&instancessize=50&duration=PT1H&subtask=browse&filter=solution-type:vm&subtaskIndex=2&q=docker%20nvidia)
 >
 > ![image-20190527171444955](http://ww2.sinaimg.cn/large/006tNc79gy1g3fy4hsqpmj311a0l2afb.jpg)
+
+
 
 外部IPはメモっておく。
 
