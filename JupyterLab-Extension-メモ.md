@@ -58,9 +58,17 @@ jupyter labextension install @krassowski/jupyterlab-lsp@1.0.0
 pip install python-language-server[all]
 ```
 
+
+
+## [jupyterlab-nvdashboard](https://github.com/rapidsai/jupyterlab-nvdashboard)
+
+GPU含めメモリや使用率を監視。Daskにも対応している。
+
+
+
 ## [jupyterlab-system-monitor](https://github.com/jtpio/jupyterlab-system-monitor)
 
-メモリ監視。本当は[jupyterlab-nvdashboard](https://github.com/rapidsai/jupyterlab-nvdashboard)が使いたいが、JupyterLab2.0系に対応していないので、とりあえずこちらを採用。
+メモリ監視。本当は[jupyterlab-nvdashboard](https://github.com/rapidsai/jupyterlab-nvdashboard)が使いたいが、JupyterLab2.0系に対応していないので、とりあえずこちらを採用。 → [対応されたっぽい](https://github.com/rapidsai/jupyterlab-nvdashboard/pull/62)
 
 
 
@@ -81,5 +89,3 @@ jupyter labextension install @aquirdturtle/collapsible_headings
 ```
 
 ![image-20200523040144817](https://tva1.sinaimg.cn/large/007S8ZIlgy1gf1tfvovk7j30db064wg0.jpg)
-
-
