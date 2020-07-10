@@ -4,6 +4,7 @@
 
 - CPU表示：https://github.com/yuvipanda/nbresuse#cpu-usage
 - メモリ監視設定：https://github.com/jtpio/jupyterlab-system-monitor#configuration
+- ショートカット用コマンド名一覧: https://github.com/jupyterlab/jupyterlab/blob/7e67f49160e185b93bfc251c05de050dd65524a6/packages/notebook-extension/src/index.ts#L69
 
 
 
